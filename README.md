@@ -39,4 +39,4 @@ This project demonstrates text processing, model training, and prediction using 
 ### **Option 2: Using GitHub / Local Machine**
 1. Clone the repository:  
 ```bash
-git clone https://github.com/<username>/AI-Spam-Detector.git
+git clone https://github.com/chilakala-jahnavi/AI_spam_detector.git
